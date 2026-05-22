@@ -1,0 +1,70 @@
+﻿# Keil / TI / embedded build outputs
+
+# Keil output directories
+**/Objects/
+**/Listings/
+**/Debug/
+**/Release/
+**/RTE/Device/*/RTE_Components.h
+
+# Keil generated build artifacts
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.o
+*.obj
+*.d
+*.crf
+*.htm
+*.build_log.htm
+*.dep
+*.iex
+*.sct.dep
+
+# User / local IDE state
+*.uvguix.*
+*.uvgui.*
+*.uvgui_*
+*.uvoptx.bak
+*_uvoptx.bak
+*.uvprojx.bak
+*_uvprojx.bak
+*.bak
+*.tmp
+*.log
+*.lock
+.vscode/*.log
+.vscode/*.lock
+
+# TI / CCS / SysConfig generated outputs and temporary folders
+Debug/
+Release/
+targetConfigs/
+.metadata/
+.config/
+.launches/
+*.launch
+*.out
+*.appimage
+*.tiimage
+*.xer4f
+*.xem0
+*.su
+*.rov.xs
+*.syscfg.log
+
+# GCC / make intermediate outputs
+build/
+dist/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Keep important project and configuration files tracked:
+# *.c, *.h, *.s, *.syscfg, *.uvprojx, *.uvoptx, *.projectspec, *.cmd,
+# *.lds, *.icf, makefile, README/guide documents, and source configs.
